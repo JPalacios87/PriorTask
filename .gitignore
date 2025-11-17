@@ -1,0 +1,13 @@
+target/
+priorTask.db
+/.idea/
+.vscode/
+*.iml
+*.class
+.DS_Store
+/.classpath
+/.project
+.settings/
+.mvn/wrapper/maven-wrapper.jar
+log/
+*.log
